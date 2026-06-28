@@ -1,0 +1,14 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+*.import
+
+# Editor-only Claude/AI tooling (not project code)
+.claude/
+
+# Rust build artifacts
+rust/target/
+rust/**/target/
+
+# GDExtension built artifacts (large binaries; rebuild via rust/build.sh)
+addons/pixelsim/bin/

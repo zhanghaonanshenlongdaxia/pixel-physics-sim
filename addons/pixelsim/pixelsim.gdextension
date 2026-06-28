@@ -1,0 +1,12 @@
+[configuration]
+entry_symbol = "gdext_rust_init"
+compatibility_minimum = "4.1"
+reloadable = true
+
+[libraries]
+windows.debug.x86_64   = "res://addons/pixelsim/bin/libpixelsim.windows.x86_64.debug.dll"
+windows.release.x86_64 = "res://addons/pixelsim/bin/libpixelsim.windows.x86_64.release.dll"
+linux.debug.x86_64     = "res://addons/pixelsim/bin/libpixelsim.linux.x86_64.debug.so"
+linux.release.x86_64   = "res://addons/pixelsim/bin/libpixelsim.linux.x86_64.release.so"
+macos.debug            = "res://addons/pixelsim/bin/libpixelsim.macos.universal.debug.dylib"
+macos.release          = "res://addons/pixelsim/bin/libpixelsim.macos.universal.release.dylib"

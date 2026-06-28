@@ -1,0 +1,16 @@
+[
+  (
+    name: "fire_extinguishes_water",
+    trigger: (
+      self_material: "fire",
+      neighbor_material: "water",
+      self_temp_min: None,
+    ),
+    outcome: (
+      self_to: "steam",
+      neighbor_to: "steam",
+      chance: 255,
+      consume_neighbor: true,
+    ),
+  ),
+]
